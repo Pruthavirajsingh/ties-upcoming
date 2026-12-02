@@ -1,4 +1,4 @@
-// Vendored from @openai/sites-vite-plugin 0.2.0 (openai/sites#9).
+﻿// Vendored from @openai/sites-vite-plugin 0.2.0 (openai/sites#9).
 // See sites-vite-plugin.LICENSE for the upstream MIT license.
 import { access, cp, mkdir, rm } from "node:fs/promises";
 import type { IncomingMessage, ServerResponse } from "node:http";
@@ -6,8 +6,8 @@ import { resolve } from "node:path";
 import type { Plugin } from "vite";
 
 const localUserId = "local_seedy";
-const localEmail = "seedy@sites.test";
-const localFullName = "Seedy";
+const localEmail = "website.ties@gmail.com";
+const localFullName = "Local owner";
 const localCookieName = "__sites_local_auth";
 const localHosts = new Set(["localhost", "127.0.0.1", "::1"]);
 const localAddresses = new Set(["127.0.0.1", "::1", "::ffff:127.0.0.1"]);
@@ -228,3 +228,4 @@ function safeReturn(value: string | null): string {
     return "/";
   }
 }
+
